@@ -1,0 +1,1000 @@
+/* Drafted by Caliper from Figma. Values are the frame's; names follow its layers. */
+
+.root {
+  width: 1440px;
+  height: 1361px;
+  box-sizing: border-box;
+  position: relative;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.root-2 {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 1440px;
+  height: 1361px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 1440px;
+  height: 1361px;
+}
+
+.background-2 {
+  position: absolute;
+  left: 0px;
+  top: 1358px;
+  width: 1439px;
+  height: 2px;
+  background: #fcf8f5;
+}
+
+.groups {
+  position: absolute;
+  left: 653px;
+  top: 917px;
+  width: 266px;
+  height: 378px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n6-50 {
+  position: absolute;
+  left: 8px;
+  top: 335px;
+  width: 44px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 14.52px;
+  color: #ba7664;
+}
+
+.vanilla-panna-co {
+  position: absolute;
+  left: 8px;
+  top: 310px;
+  width: 147px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.1px;
+  font-weight: 600;
+  line-height: 17.06px;
+  color: #6a5f5c;
+}
+
+.panna-cotta {
+  position: absolute;
+  left: 8px;
+  top: 287px;
+  width: 78px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12.2px;
+  font-weight: 600;
+  line-height: 14.76px;
+  color: #b6aba8;
+}
+
+.image {
+  position: absolute;
+  left: 8px;
+  top: 9px;
+  width: 251px;
+  height: 240px;
+  border-radius: 4px;
+}
+
+.button {
+  position: absolute;
+  left: 47px;
+  top: 220px;
+  width: 172px;
+  height: 56px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-3 {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  width: 159px;
+  height: 44px;
+  background: #fefefc;
+  border-radius: 19px;
+}
+
+.add-to-cart {
+  position: absolute;
+  left: 62px;
+  top: 19px;
+  width: 78px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #817a78;
+}
+
+.image-2 {
+  position: absolute;
+  left: 34px;
+  top: 20px;
+  width: 19px;
+  height: 18px;
+}
+
+.groups-2 {
+  position: absolute;
+  left: 378px;
+  top: 918px;
+  width: 265px;
+  height: 373px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n5-50 {
+  position: absolute;
+  left: 8px;
+  top: 334px;
+  width: 44px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.3px;
+  font-weight: 600;
+  line-height: 16.1px;
+  color: #ba7663;
+}
+
+.salted-caramel-b {
+  position: absolute;
+  left: 8px;
+  top: 309px;
+  width: 180px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 17.55px;
+  color: #4c403d;
+}
+
+.brownie {
+  position: absolute;
+  left: 9px;
+  top: 286px;
+  width: 50px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 11.6px;
+  font-weight: 600;
+  line-height: 14.04px;
+  color: #afa3a0;
+}
+
+.image-3 {
+  position: absolute;
+  left: 8px;
+  top: 7px;
+  width: 251px;
+  height: 243px;
+}
+
+.button-2 {
+  position: absolute;
+  left: 48px;
+  top: 219px;
+  width: 171px;
+  height: 56px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-4 {
+  position: absolute;
+  left: 6px;
+  top: 7px;
+  width: 160px;
+  height: 44px;
+  background: #fefdfc;
+  border-radius: 21px;
+}
+
+.add-to-cart-2 {
+  position: absolute;
+  left: 61px;
+  top: 19px;
+  width: 78px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #797170;
+}
+
+.image-4 {
+  position: absolute;
+  left: 34px;
+  top: 20px;
+  width: 18px;
+  height: 18px;
+}
+
+.groups-3 {
+  position: absolute;
+  left: 104px;
+  top: 918px;
+  width: 264px;
+  height: 374px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n4-50 {
+  position: absolute;
+  left: 8px;
+  top: 334px;
+  width: 44px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.3px;
+  font-weight: 600;
+  line-height: 16.1px;
+  color: #bc7662;
+}
+
+.red-velvet-cake {
+  position: absolute;
+  left: 8px;
+  top: 309px;
+  width: 122px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.8px;
+  font-weight: 600;
+  line-height: 17.91px;
+  color: #5d524e;
+}
+
+.cake {
+  position: absolute;
+  left: 8px;
+  top: 286px;
+  width: 32px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12.2px;
+  font-weight: 600;
+  line-height: 14.76px;
+  color: #c8bdba;
+}
+
+.image-5 {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 251px;
+  height: 240px;
+}
+
+.button-3 {
+  position: absolute;
+  left: 47px;
+  top: 220px;
+  width: 171px;
+  height: 54px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-5 {
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  width: 160px;
+  height: 44px;
+  background: #fefefc;
+  border-radius: 21px;
+}
+
+.add-to-cart-3 {
+  position: absolute;
+  left: 62px;
+  top: 18px;
+  width: 77px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #7c7572;
+}
+
+.image-6 {
+  position: absolute;
+  left: 34px;
+  top: 19px;
+  width: 19px;
+  height: 18px;
+}
+
+.groups-4 {
+  position: absolute;
+  left: 652px;
+  top: 538px;
+  width: 267px;
+  height: 368px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n5-00 {
+  position: absolute;
+  left: 9px;
+  top: 335px;
+  width: 44px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 14.52px;
+  color: #bb7864;
+}
+
+.lemon-meringue-p {
+  position: absolute;
+  left: 10px;
+  top: 310px;
+  width: 154px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 17.55px;
+  color: #635855;
+}
+
+.pie {
+  position: absolute;
+  left: 9px;
+  top: 286px;
+  width: 22px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 11.9px;
+  font-weight: 600;
+  line-height: 14.4px;
+  text-align: center;
+  color: #bbafad;
+}
+
+.image-7 {
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  width: 251px;
+  height: 241px;
+}
+
+.button-4 {
+  position: absolute;
+  left: 48px;
+  top: 221px;
+  width: 171px;
+  height: 55px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-6 {
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  width: 159px;
+  height: 44px;
+  background: #fefdfc;
+  border-radius: 21px;
+}
+
+.add-to-cart-4 {
+  position: absolute;
+  left: 62px;
+  top: 19px;
+  width: 77px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #716b68;
+}
+
+.image-8 {
+  position: absolute;
+  left: 34px;
+  top: 19px;
+  width: 19px;
+  height: 18px;
+}
+
+.groups-5 {
+  position: absolute;
+  left: 378px;
+  top: 537px;
+  width: 264px;
+  height: 367px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n4-00 {
+  position: absolute;
+  left: 8px;
+  top: 336px;
+  width: 46px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.3px;
+  font-weight: 600;
+  line-height: 16.1px;
+  color: #bd7762;
+}
+
+.pistachio-baklav {
+  position: absolute;
+  left: 9px;
+  top: 311px;
+  width: 131px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.1px;
+  font-weight: 600;
+  line-height: 17.06px;
+  color: #544845;
+}
+
+.baklava {
+  position: absolute;
+  left: 9px;
+  top: 288px;
+  width: 48px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12.2px;
+  font-weight: 600;
+  line-height: 14.76px;
+  color: #ada09e;
+}
+
+.image-9 {
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  width: 251px;
+  height: 240px;
+}
+
+.button-5 {
+  position: absolute;
+  left: 48px;
+  top: 222px;
+  width: 171px;
+  height: 55px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-7 {
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  width: 160px;
+  height: 44px;
+  background: #fdfdfc;
+  border-radius: 21px;
+}
+
+.add-to-cart-5 {
+  position: absolute;
+  left: 61px;
+  top: 18px;
+  width: 78px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #746c6a;
+}
+
+.image-10 {
+  position: absolute;
+  left: 34px;
+  top: 19px;
+  width: 18px;
+  height: 18px;
+}
+
+.groups-6 {
+  position: absolute;
+  left: 104px;
+  top: 538px;
+  width: 265px;
+  height: 364px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n5-50-2 {
+  position: absolute;
+  left: 8px;
+  top: 336px;
+  width: 43px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.3px;
+  font-weight: 600;
+  line-height: 16.1px;
+  color: #bb7865;
+}
+
+.classic-tiramisu {
+  position: absolute;
+  left: 8px;
+  top: 311px;
+  width: 121px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.1px;
+  font-weight: 600;
+  line-height: 17.06px;
+  color: #544946;
+}
+
+.tiramisu {
+  position: absolute;
+  left: 7px;
+  top: 287px;
+  width: 54px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 11.6px;
+  font-weight: 600;
+  line-height: 14.04px;
+  color: #b4a7a5;
+}
+
+.image-11 {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 251px;
+  height: 241px;
+}
+
+.button-6 {
+  position: absolute;
+  left: 47px;
+  top: 221px;
+  width: 171px;
+  height: 55px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-8 {
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  width: 160px;
+  height: 44px;
+  background: #fefefd;
+  border-radius: 21px;
+}
+
+.add-to-cart-6 {
+  position: absolute;
+  left: 62px;
+  top: 19px;
+  width: 77px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #746d6b;
+}
+
+.image-12 {
+  position: absolute;
+  left: 34px;
+  top: 19px;
+  width: 19px;
+  height: 18px;
+}
+
+.groups-7 {
+  position: absolute;
+  left: 33px;
+  top: 0px;
+  width: 1407px;
+  height: 545px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.groups-8 {
+  position: absolute;
+  left: 904px;
+  top: 81px;
+  width: 399px;
+  height: 309px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-9 {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  width: 384px;
+  height: 299px;
+  background: #ffffff;
+}
+
+.your-added-items {
+  position: absolute;
+  left: 89px;
+  top: 246px;
+  width: 221px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12.9px;
+  font-weight: 600;
+  line-height: 15.61px;
+  color: #988a87;
+}
+
+.image-13 {
+  position: absolute;
+  left: 138px;
+  top: 116px;
+  width: 121px;
+  height: 102px;
+}
+
+.your-cart-0 {
+  position: absolute;
+  left: 30px;
+  top: 33px;
+  width: 156px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 23.2px;
+  font-weight: 600;
+  line-height: 28.08px;
+  color: #c66c50;
+}
+
+.groups-9 {
+  position: absolute;
+  left: 620px;
+  top: 160px;
+  width: 266px;
+  height: 367px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n8-00 {
+  position: absolute;
+  left: 8px;
+  top: 334px;
+  width: 45px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.3px;
+  font-weight: 600;
+  line-height: 16.1px;
+  color: #bd7765;
+}
+
+.macaron-mix-of-f {
+  position: absolute;
+  left: 8px;
+  top: 309px;
+  width: 150px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 17.55px;
+  color: #665b59;
+}
+
+.macaron {
+  position: absolute;
+  left: 8px;
+  top: 287px;
+  width: 55px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12.2px;
+  font-weight: 600;
+  line-height: 14.76px;
+  color: #b5a8a5;
+}
+
+.button-7 {
+  position: absolute;
+  left: 47px;
+  top: 219px;
+  width: 172px;
+  height: 56px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-10 {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  width: 159px;
+  height: 44px;
+  background: #fefdfc;
+  border-radius: 21px;
+}
+
+.add-to-cart-7 {
+  position: absolute;
+  left: 62px;
+  top: 19px;
+  width: 78px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #807977;
+}
+
+.image-14 {
+  position: absolute;
+  left: 34px;
+  top: 20px;
+  width: 19px;
+  height: 18px;
+}
+
+.image-15 {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 251px;
+  height: 218px;
+  border-radius: 4px;
+}
+
+.groups-10 {
+  position: absolute;
+  left: 345px;
+  top: 161px;
+  width: 265px;
+  height: 364px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n7-00 {
+  position: absolute;
+  left: 8px;
+  top: 333px;
+  width: 43px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.3px;
+  font-weight: 600;
+  line-height: 16.1px;
+  color: #bc7964;
+}
+
+.vanilla-bean-cr {
+  position: absolute;
+  left: 8px;
+  top: 308px;
+  width: 198px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.1px;
+  font-weight: 600;
+  line-height: 17.06px;
+  color: #4d4340;
+}
+
+.creme-brulee {
+  position: absolute;
+  left: 8px;
+  top: 285px;
+  width: 87px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 12.2px;
+  font-weight: 600;
+  line-height: 14.76px;
+  color: #bcb0ad;
+}
+
+.image-16 {
+  position: absolute;
+  left: 8px;
+  top: 7px;
+  width: 251px;
+  height: 240px;
+  border-radius: 3px;
+}
+
+.button-8 {
+  position: absolute;
+  left: 48px;
+  top: 219px;
+  width: 171px;
+  height: 55px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-11 {
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  width: 158px;
+  height: 44px;
+  background: #fefdfc;
+  border-radius: 19px;
+}
+
+.add-to-cart-8 {
+  position: absolute;
+  left: 61px;
+  top: 19px;
+  width: 78px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #77706d;
+}
+
+.image-17 {
+  position: absolute;
+  left: 34px;
+  top: 19px;
+  width: 18px;
+  height: 18px;
+}
+
+.groups-11 {
+  position: absolute;
+  left: 72px;
+  top: 159px;
+  width: 265px;
+  height: 366px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.n6-50-2 {
+  position: absolute;
+  left: 7px;
+  top: 336px;
+  width: 43px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.3px;
+  font-weight: 600;
+  line-height: 16.1px;
+  color: #bc7863;
+}
+
+.waffle-with-berr {
+  position: absolute;
+  left: 7px;
+  top: 311px;
+  width: 143px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14.1px;
+  font-weight: 600;
+  line-height: 17.06px;
+  color: #6e6461;
+}
+
+.waffle {
+  position: absolute;
+  left: 7px;
+  top: 287px;
+  width: 41px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 11.6px;
+  font-weight: 600;
+  line-height: 14.04px;
+  color: #aca09c;
+}
+
+.image-18 {
+  position: absolute;
+  left: 7px;
+  top: 9px;
+  width: 251px;
+  height: 240px;
+  border-radius: 3px;
+}
+
+.button-9 {
+  position: absolute;
+  left: 46px;
+  top: 221px;
+  width: 171px;
+  height: 55px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+
+.background-12 {
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  width: 159px;
+  height: 44px;
+  background: #fdfdfc;
+  border-radius: 19px;
+}
+
+.add-to-cart-9 {
+  position: absolute;
+  left: 62px;
+  top: 19px;
+  width: 77px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16.34px;
+  color: #766f6d;
+}
+
+.image-19 {
+  position: absolute;
+  left: 34px;
+  top: 19px;
+  width: 19px;
+  height: 18px;
+}
+
+.desserts {
+  position: absolute;
+  left: 81px;
+  top: 93px;
+  width: 174px;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 36.8px;
+  font-weight: 600;
+  line-height: 44.54px;
+  color: #3f2d28;
+}
